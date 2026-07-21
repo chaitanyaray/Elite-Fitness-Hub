@@ -68,7 +68,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenJoinModal }) => {
         <div className="absolute inset-0 z-0">
           <img
             src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=90"
-            alt="M7 Fitness Studio Interior"
+            alt="Power Station Fitness Studio Interior"
             className="w-full h-full object-cover scale-105 filter brightness-50 contrast-125"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/70 to-black/60" />
@@ -76,8 +76,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenJoinModal }) => {
         </div>
 
         {/* Floating Background Accents */}
-        <div className="absolute top-1/4 left-10 w-96 h-96 bg-[#9EFF00]/15 rounded-full blur-3xl pointer-events-none" />
-        <div className="absolute bottom-10 right-10 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute top-1/4 left-10 w-96 h-96 bg-[#FFC700]/15 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute bottom-10 right-10 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           
@@ -86,9 +86,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenJoinModal }) => {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card border border-[#9EFF00]/30 text-xs font-extrabold uppercase tracking-widest text-[#9EFF00] mb-8 shadow-[0_0_20px_rgba(158,255,0,0.25)]"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card border border-[#FFC700]/30 text-xs font-extrabold uppercase tracking-widest text-[#FFC700] mb-8 shadow-[0_0_20px_rgba(255,199,0,0.25)]"
           >
-            <Zap className="w-4 h-4 fill-current text-[#9EFF00]" />
+            <Zap className="w-4 h-4 fill-current text-[#FFC700]" />
             <span>HYDERABAD'S PREMIER DARK LUXURY GYM</span>
           </motion.div>
 
@@ -99,9 +99,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenJoinModal }) => {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-black font-heading uppercase text-white tracking-tight leading-[0.9] text-center"
           >
-            M7 <span className="neon-gradient-text">FITNESS</span>
+            POWER <span className="neon-gradient-text">STATION</span>
             <br />
-            STUDIO
+            FITNESS STUDIO
           </motion.h1>
 
           {/* Subheading */}
@@ -113,7 +113,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenJoinModal }) => {
           >
             Transform Your Body. Build Your Confidence.
             <br className="hidden sm:inline" />
-            <span className="text-[#9EFF00] font-bold">Become Your Strongest Self.</span>
+            <span className="text-[#FFC700] font-bold">Become Your Strongest Self.</span>
           </motion.p>
 
           {/* Action Buttons */}
@@ -125,7 +125,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenJoinModal }) => {
           >
             <button
               onClick={onOpenJoinModal}
-              className="w-full sm:w-auto px-8 py-4 rounded-full bg-[#9EFF00] hover:bg-[#b4ff33] text-black font-black text-sm uppercase tracking-wider flex items-center justify-center gap-3 shadow-[0_0_30px_rgba(158,255,0,0.4)] hover:shadow-[0_0_45px_rgba(158,255,0,0.6)] transition-all transform hover:-translate-y-1"
+              className="w-full sm:w-auto px-8 py-4 rounded-full bg-[#FFC700] hover:bg-[#ffd633] text-black font-black text-sm uppercase tracking-wider flex items-center justify-center gap-3 shadow-[0_0_30px_rgba(255,199,0,0.4)] hover:shadow-[0_0_45px_rgba(255,199,0,0.6)] transition-all transform hover:-translate-y-1"
             >
               <span>JOIN NOW</span>
               <ArrowRight className="w-5 h-5 stroke-[3]" />
@@ -133,9 +133,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenJoinModal }) => {
 
             <button
               onClick={onOpenJoinModal}
-              className="w-full sm:w-auto px-8 py-4 rounded-full glass-card hover:bg-white/10 text-white font-bold text-sm uppercase tracking-wider border border-white/20 hover:border-[#9EFF00] flex items-center justify-center gap-2 transition-all transform hover:-translate-y-1"
+              className="w-full sm:w-auto px-8 py-4 rounded-full glass-card hover:bg-white/10 text-white font-bold text-sm uppercase tracking-wider border border-white/20 hover:border-[#FFC700] flex items-center justify-center gap-2 transition-all transform hover:-translate-y-1"
             >
-              <Sparkles className="w-4 h-4 text-[#9EFF00]" />
+              <Sparkles className="w-4 h-4 text-[#FFC700]" />
               <span>CLAIM FREE TRIAL</span>
             </button>
           </motion.div>
@@ -152,12 +152,12 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenJoinModal }) => {
               return (
                 <div
                   key={idx}
-                  className="glass-card p-5 rounded-2xl border border-white/10 hover:border-[#9EFF00]/40 transition-all duration-300 text-center group"
+                  className="glass-card p-5 rounded-2xl border border-white/10 hover:border-[#FFC700]/40 transition-all duration-300 text-center group"
                 >
-                  <div className="w-10 h-10 rounded-xl bg-zinc-900 border border-zinc-800 text-[#9EFF00] flex items-center justify-center mx-auto mb-2 group-hover:scale-110 transition-transform">
+                  <div className="w-10 h-10 rounded-xl bg-zinc-900 border border-zinc-800 text-[#FFC700] flex items-center justify-center mx-auto mb-2 group-hover:scale-110 transition-transform">
                     <Icon className="w-5 h-5" />
                   </div>
-                  <span className="text-3xl sm:text-4xl font-black font-heading text-white tracking-tight group-hover:text-[#9EFF00] transition-colors">
+                  <span className="text-3xl sm:text-4xl font-black font-heading text-white tracking-tight group-hover:text-[#FFC700] transition-colors">
                     {stat.value}
                   </span>
                   <p className="text-xs uppercase tracking-wider font-semibold text-zinc-400 mt-1">
@@ -171,7 +171,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenJoinModal }) => {
           {/* Scroll Indicator */}
           <div className="mt-12 flex flex-col items-center gap-2 text-zinc-500 animate-bounce">
             <span className="text-[10px] uppercase tracking-widest font-bold">Scroll Down</span>
-            <ChevronDown className="w-5 h-5 text-[#9EFF00]" />
+            <ChevronDown className="w-5 h-5 text-[#FFC700]" />
           </div>
 
         </div>
@@ -180,14 +180,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenJoinModal }) => {
       {/* ================= WHY CHOOSE US ================= */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto space-y-3 mb-16">
-          <span className="text-xs font-black uppercase tracking-widest text-[#9EFF00]">
-            THE M7 ADVANTAGE
+          <span className="text-xs font-black uppercase tracking-widest text-[#FFC700]">
+            THE POWER STATION ADVANTAGE
           </span>
           <h2 className="text-4xl sm:text-5xl font-black font-heading uppercase text-white tracking-tight">
-            WHY CHOOSE <span className="text-[#9EFF00]">M7 FITNESS STUDIO</span>
+            WHY CHOOSE <span className="text-[#FFC700]">POWER STATION STUDIO</span>
           </h2>
           <p className="text-zinc-400 text-sm">
-            We combine high-performance resistance equipment, certified trainers, and a dark luxury aesthetic to deliver an unparalleled workout experience in Hyderabad.
+            We combine high-performance resistance equipment, certified trainers, and a dark luxury aesthetic to deliver an unparalleled workout experience in Sanjeeva Reddy Nagar, Hyderabad.
           </p>
         </div>
 
@@ -200,7 +200,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenJoinModal }) => {
                 whileHover={{ y: -6 }}
                 className="glass-card glass-card-hover p-8 rounded-3xl space-y-4 relative group"
               >
-                <div className="w-14 h-14 rounded-2xl bg-zinc-900 border border-zinc-800 text-[#9EFF00] flex items-center justify-center group-hover:bg-[#9EFF00] group-hover:text-black transition-all duration-300 shadow-lg">
+                <div className="w-14 h-14 rounded-2xl bg-zinc-900 border border-zinc-800 text-[#FFC700] flex items-center justify-center group-hover:bg-[#FFC700] group-hover:text-black transition-all duration-300 shadow-lg">
                   <Icon className="w-7 h-7 stroke-[2]" />
                 </div>
                 <h3 className="text-xl font-bold font-heading text-white uppercase">
@@ -219,17 +219,17 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenJoinModal }) => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div>
-            <span className="text-xs font-black uppercase tracking-widest text-[#9EFF00]">
+            <span className="text-xs font-black uppercase tracking-widest text-[#FFC700]">
               WORLD-CLASS TRAINING
             </span>
             <h2 className="text-4xl sm:text-5xl font-black font-heading uppercase text-white tracking-tight mt-1">
-              FEATURED <span className="text-[#9EFF00]">PROGRAMS</span>
+              FEATURED <span className="text-[#FFC700]">PROGRAMS</span>
             </h2>
           </div>
 
           <Link
             to="/programs"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-zinc-900 border border-zinc-800 text-white font-bold text-xs uppercase tracking-wider hover:border-[#9EFF00] hover:text-[#9EFF00] transition-all self-start md:self-auto"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-zinc-900 border border-zinc-800 text-white font-bold text-xs uppercase tracking-wider hover:border-[#FFC700] hover:text-[#FFC700] transition-all self-start md:self-auto"
           >
             <span>VIEW ALL 20+ PROGRAMS</span>
             <ArrowRight className="w-4 h-4" />
@@ -240,7 +240,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenJoinModal }) => {
           {featuredPrograms.map((prog, idx) => (
             <div
               key={idx}
-              className="glass-card rounded-3xl overflow-hidden border border-white/10 hover:border-[#9EFF00]/40 transition-all duration-300 group flex flex-col justify-between"
+              className="glass-card rounded-3xl overflow-hidden border border-white/10 hover:border-[#FFC700]/40 transition-all duration-300 group flex flex-col justify-between"
             >
               <div className="relative h-64 overflow-hidden">
                 <img
@@ -249,14 +249,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenJoinModal }) => {
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/40 to-transparent" />
-                <span className="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#9EFF00] text-black font-black text-[10px] uppercase tracking-wider">
+                <span className="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#FFC700] text-black font-black text-[10px] uppercase tracking-wider">
                   {prog.badge}
                 </span>
               </div>
 
               <div className="p-6 space-y-4 flex-1 flex flex-col justify-between">
                 <div>
-                  <h3 className="text-2xl font-black font-heading uppercase text-white group-hover:text-[#9EFF00] transition-colors">
+                  <h3 className="text-2xl font-black font-heading uppercase text-white group-hover:text-[#FFC700] transition-colors">
                     {prog.title}
                   </h3>
                   <p className="text-zinc-400 text-sm mt-2 leading-relaxed">
@@ -266,7 +266,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenJoinModal }) => {
 
                 <Link
                   to="/programs"
-                  className="inline-flex items-center gap-2 text-xs font-bold text-[#9EFF00] uppercase tracking-wider pt-4 border-t border-zinc-800/80 group-hover:translate-x-1 transition-transform"
+                  className="inline-flex items-center gap-2 text-xs font-bold text-[#FFC700] uppercase tracking-wider pt-4 border-t border-zinc-800/80 group-hover:translate-x-1 transition-transform"
                 >
                   <span>Explore Program Details</span>
                   <ArrowRight className="w-4 h-4" />
@@ -284,40 +284,40 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenJoinModal }) => {
 
       {/* ================= HIGH CONVERSION CTA BANNER ================= */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="relative rounded-3xl overflow-hidden bg-gradient-to-r from-zinc-950 via-zinc-900 to-zinc-950 border border-[#9EFF00]/30 p-10 md:p-16 text-center space-y-8 shadow-[0_0_50px_rgba(158,255,0,0.15)]">
+        <div className="relative rounded-3xl overflow-hidden bg-gradient-to-r from-zinc-950 via-zinc-900 to-zinc-950 border border-[#FFC700]/30 p-10 md:p-16 text-center space-y-8 shadow-[0_0_50px_rgba(255,199,0,0.15)]">
           
-          <div className="absolute top-0 right-0 w-80 h-80 bg-[#9EFF00]/15 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute top-0 right-0 w-80 h-80 bg-[#FFC700]/15 rounded-full blur-3xl pointer-events-none" />
           
           <div className="relative z-10 max-w-3xl mx-auto space-y-4">
-            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#9EFF00]/20 text-[#9EFF00] border border-[#9EFF00]/40 font-bold text-xs uppercase tracking-wider">
+            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FFC700]/20 text-[#FFC700] border border-[#FFC700]/40 font-bold text-xs uppercase tracking-wider">
               <Flame className="w-4 h-4 fill-current" />
               SPECIAL INAUGURAL OFFER
             </span>
 
             <h2 className="text-4xl sm:text-6xl font-black font-heading uppercase text-white tracking-tight">
               START YOUR FITNESS <br />
-              <span className="text-[#9EFF00]">JOURNEY TODAY</span>
+              <span className="text-[#FFC700]">JOURNEY TODAY</span>
             </h2>
 
             <p className="text-zinc-300 text-base leading-relaxed">
-              Visit M7 Fitness Studio in Kalyan Nagar, Yousufguda, Hyderabad. Claim your 1-Day Free VIP Pass with complimentary body composition analysis.
+              Visit Power Station Fitness Studio in BK Guda, Sanjeeva Reddy Nagar, Hyderabad. Claim your 1-Day Free VIP Pass with complimentary body composition analysis.
             </p>
           </div>
 
           <div className="relative z-10 flex flex-col sm:flex-row items-center justify-center gap-4">
             <button
               onClick={onOpenJoinModal}
-              className="w-full sm:w-auto px-10 py-4 rounded-full bg-[#9EFF00] hover:bg-[#b4ff33] text-black font-black text-sm uppercase tracking-wider shadow-[0_0_30px_rgba(158,255,0,0.4)] transition-all"
+              className="w-full sm:w-auto px-10 py-4 rounded-full bg-[#FFC700] hover:bg-[#ffd633] text-black font-black text-sm uppercase tracking-wider shadow-[0_0_30px_rgba(255,199,0,0.4)] transition-all"
             >
               BOOK FREE TRIAL PASS
             </button>
 
             <a
-              href="tel:7396986962"
+              href="tel:9000143011"
               className="w-full sm:w-auto px-10 py-4 rounded-full bg-zinc-900 hover:bg-zinc-800 text-white font-bold text-sm uppercase tracking-wider border border-zinc-700 flex items-center justify-center gap-2 transition-all"
             >
-              <Phone className="w-4 h-4 text-[#9EFF00]" />
-              <span>CALL 7396986962</span>
+              <Phone className="w-4 h-4 text-[#FFC700]" />
+              <span>CALL 9000143011</span>
             </a>
           </div>
 
