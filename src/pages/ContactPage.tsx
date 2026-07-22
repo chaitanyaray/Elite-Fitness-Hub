@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { MapPin, Phone, MessageSquare, Clock, Send, CheckCircle2 } from 'lucide-react';
+import { MapPin, Phone, MessageSquare, Clock, Send, CheckCircle2, Mail } from 'lucide-react';
 import confetti from 'canvas-confetti';
 
 export const ContactPage: React.FC = () => {
@@ -21,7 +21,7 @@ export const ContactPage: React.FC = () => {
     confetti({
       particleCount: 80,
       spread: 60,
-      colors: ['#FF4D4D', '#FFFFFF', '#F59E0B'],
+      colors: ['#A855F7', '#FFFFFF', '#F59E0B'],
     });
   };
 
@@ -30,14 +30,14 @@ export const ContactPage: React.FC = () => {
       
       {/* Header */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-        <span className="inline-block px-4 py-1 rounded-full bg-[#FF4D4D]/10 border border-[#FF4D4D]/30 text-xs font-bold uppercase tracking-widest text-[#FF4D4D]">
+        <span className="inline-block px-4 py-1 rounded-full bg-[#A855F7]/10 border border-[#A855F7]/30 text-xs font-bold uppercase tracking-widest text-[#A855F7]">
           GET IN TOUCH
         </span>
         <h1 className="text-4xl sm:text-6xl md:text-7xl font-black font-heading uppercase text-white tracking-tight">
-          CONTACT <span className="text-[#FF4D4D]">V555 FITNESS ZONE</span>
+          CONTACT <span className="text-[#A855F7]">Crystal Gym</span>
         </h1>
         <p className="text-zinc-400 text-base max-w-2xl mx-auto">
-          Have questions about memberships, personal training, or facilities? Connect with our team in Moti Nagar, Borabanda, Hyderabad today.
+          Have questions about memberships, personal training, or facilities? Connect with our team in Ashok Nagar, Mandya, Karnataka today.
         </p>
       </section>
 
@@ -49,7 +49,7 @@ export const ContactPage: React.FC = () => {
           <div className="lg:col-span-7 glass-card rounded-3xl p-8 sm:p-10 border border-white/10 space-y-6">
             <div>
               <h2 className="text-2xl sm:text-3xl font-black font-heading uppercase text-white">
-                SEND US A <span className="text-[#FF4D4D]">DIRECT MESSAGE</span>
+                SEND US A <span className="text-[#A855F7]">DIRECT MESSAGE</span>
               </h2>
               <p className="text-xs text-zinc-400 mt-1">We respond within 15 minutes during operating hours.</p>
             </div>
@@ -67,7 +67,7 @@ export const ContactPage: React.FC = () => {
                       placeholder="Rahul Varma"
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-sm focus:outline-none focus:border-[#FF4D4D]"
+                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-sm focus:outline-none focus:border-[#A855F7]"
                     />
                   </div>
 
@@ -84,7 +84,7 @@ export const ContactPage: React.FC = () => {
                       placeholder="10-digit mobile number"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value.replace(/\D/g, '').slice(0, 10) })}
-                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-sm focus:outline-none focus:border-[#FF4D4D]"
+                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-sm focus:outline-none focus:border-[#A855F7]"
                     />
                   </div>
                 </div>
@@ -100,7 +100,7 @@ export const ContactPage: React.FC = () => {
                       placeholder="rahul@example.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-sm focus:outline-none focus:border-[#FF4D4D]"
+                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-sm focus:outline-none focus:border-[#A855F7]"
                     />
                   </div>
 
@@ -111,7 +111,7 @@ export const ContactPage: React.FC = () => {
                     <select
                       value={formData.service}
                       onChange={(e) => setFormData({ ...formData, service: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-xs font-semibold focus:outline-none focus:border-[#FF4D4D]"
+                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-xs font-semibold focus:outline-none focus:border-[#A855F7]"
                     >
                       <option value="Membership Inquiry">Membership Inquiry</option>
                       <option value="Personal Coaching Pass">Personal Coaching Pass</option>
@@ -130,13 +130,13 @@ export const ContactPage: React.FC = () => {
                     placeholder="Tell us about your fitness targets..."
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-sm focus:outline-none focus:border-[#FF4D4D] resize-none"
+                    className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-sm focus:outline-none focus:border-[#A855F7] resize-none"
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full py-4 rounded-xl bg-[#FF4D4D] hover:bg-[#FF6666] text-black font-black text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(255,77,77,0.3)] transition-all"
+                  className="w-full py-4 rounded-xl bg-[#A855F7] hover:bg-[#C084FC] text-black font-black text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(168, 85, 247,0.3)] transition-all"
                 >
                   <Send className="w-4 h-4 fill-current" />
                   <span>SUBMIT INQUIRY</span>
@@ -144,12 +144,12 @@ export const ContactPage: React.FC = () => {
               </form>
             ) : (
               <div className="py-12 text-center space-y-4">
-                <div className="w-16 h-16 rounded-full bg-[#FF4D4D]/20 border border-[#FF4D4D] flex items-center justify-center mx-auto text-[#FF4D4D]">
+                <div className="w-16 h-16 rounded-full bg-[#A855F7]/20 border border-[#A855F7] flex items-center justify-center mx-auto text-[#A855F7]">
                   <CheckCircle2 className="w-8 h-8" />
                 </div>
                 <h3 className="text-2xl font-black font-heading uppercase text-white">MESSAGE RECEIVED</h3>
                 <p className="text-xs text-zinc-400 max-w-sm mx-auto leading-relaxed">
-                  Thank you, <strong className="text-white">{formData.name}</strong>. Our front desk will contact you via phone/WhatsApp at <strong className="text-[#FF4D4D]">{formData.phone}</strong> shortly.
+                  Thank you, <strong className="text-white">{formData.name}</strong>. Our front desk will contact you via phone/WhatsApp at <strong className="text-[#A855F7]">{formData.phone}</strong> shortly.
                 </p>
                 <button
                   onClick={() => setSubmitted(false)}
@@ -167,56 +167,67 @@ export const ContactPage: React.FC = () => {
             {/* Location Card */}
             <div className="glass-card p-6 rounded-3xl border border-white/10 space-y-4">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#FF4D4D]/10 border border-[#FF4D4D]/30 text-[#FF4D4D] flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-[#A855F7]/10 border border-[#A855F7]/30 text-[#A855F7] flex items-center justify-center shrink-0">
                   <MapPin className="w-5 h-5" />
                 </div>
                 <div>
                   <h3 className="text-white font-bold font-heading uppercase text-sm">STUDIO LOCATION</h3>
-                  <p className="text-xs text-zinc-400">Visit us in Moti Nagar</p>
+                  <p className="text-xs text-zinc-400">Visit us in Ashok Nagar</p>
                 </div>
               </div>
               <p className="text-xs text-zinc-300 leading-relaxed font-medium pl-1">
-                x road, Moti Nagar, Borabanda, Hyderabad, Telangana 500114
+                1499/1 , 5th Main Road 6th cross, 2nd Main Rd, Ashok Nagar, Mandya, Karnataka 571401
               </p>
             </div>
 
-            {/* Direct Phone & WhatsApp */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {/* Direct Phone, WhatsApp & Email */}
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               <a
-                href="tel:9866684340"
-                className="glass-card p-5 rounded-2xl border border-white/10 hover:border-[#FF4D4D]/50 transition-all group"
+                href="tel:09019926939"
+                className="glass-card p-5 rounded-2xl border border-white/10 hover:border-[#A855F7]/50 transition-all group text-center flex flex-col items-center justify-center"
               >
-                <div className="w-9 h-9 rounded-xl bg-zinc-900 text-[#FF4D4D] flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
+                <div className="w-9 h-9 rounded-xl bg-zinc-900 text-[#A855F7] flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
                   <Phone className="w-4 h-4" />
                 </div>
-                <span className="text-[10px] text-zinc-400 uppercase font-bold block">Call Desk</span>
-                <span className="text-base font-black text-white font-heading">9866684340</span>
+                <span className="text-[10px] text-zinc-400 uppercase font-bold block text-center">Call Desk</span>
+                <span className="text-sm font-black text-white font-heading">09019926939</span>
               </a>
 
               <a
-                href="https://wa.me/919866684340"
+                href="https://wa.me/919019926939"
                 target="_blank"
                 rel="noreferrer"
-                className="glass-card p-5 rounded-2xl border border-white/10 hover:border-emerald-500/50 transition-all group"
+                className="glass-card p-5 rounded-2xl border border-white/10 hover:border-emerald-500/50 transition-all group text-center flex flex-col items-center justify-center"
               >
                 <div className="w-9 h-9 rounded-xl bg-zinc-900 text-emerald-400 flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
                   <MessageSquare className="w-4 h-4" />
                 </div>
-                <span className="text-[10px] text-zinc-400 uppercase font-bold block">WhatsApp Chat</span>
-                <span className="text-base font-black text-white font-heading">9866684340</span>
+                <span className="text-[10px] text-zinc-400 uppercase font-bold block text-center">WhatsApp Chat</span>
+                <span className="text-sm font-black text-white font-heading">90199 26939</span>
+              </a>
+
+              <a
+                href="mailto:crystalgym@gmail.com"
+                className="glass-card p-5 rounded-2xl border border-white/10 hover:border-[#A855F7]/50 transition-all group text-center flex flex-col items-center justify-center w-full overflow-hidden"
+              >
+                <div className="w-9 h-9 rounded-xl bg-zinc-900 text-[#A855F7] flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
+                  <Mail className="w-4 h-4" />
+                </div>
+                <span className="text-[10px] text-zinc-400 uppercase font-bold block text-center">Email Desk</span>
+                <span className="text-xs font-black text-white font-heading truncate w-full text-center block">crystalgym@gmail.com</span>
               </a>
             </div>
 
             {/* Operating Hours */}
             <div className="glass-card p-6 rounded-3xl border border-white/10 space-y-3">
               <div className="flex items-center gap-3">
-                <Clock className="w-5 h-5 text-[#FF4D4D]" />
+                <Clock className="w-5 h-5 text-[#A855F7]" />
                 <h3 className="text-white font-bold font-heading uppercase text-sm">BUSINESS HOURS</h3>
               </div>
               <div className="space-y-2 text-xs text-zinc-300 pt-2 border-t border-zinc-800">
                 <div className="flex justify-between">
                   <span>Monday - Saturday</span>
-                  <span className="text-[#FF4D4D] font-bold">5:00 AM - 9:30 PM</span>
+                  <span className="text-[#A855F7] font-bold">5:00 AM - 9:30 PM</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Sunday</span>
@@ -234,8 +245,8 @@ export const ContactPage: React.FC = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="rounded-3xl overflow-hidden border border-white/10 shadow-2xl h-96 relative">
           <iframe
-            title="V555 Fitness Zone Google Map Location"
-            src="https://maps.google.com/maps?q=V555%20Fitness%20Zone,%20Moti%20Nagar,%20Borabanda,%20Hyderabad,%20Telangana%20500114&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            title="Crystal Gym Google Map Location"
+            src="https://maps.google.com/maps?q=Crystal%20Gym,%20Ashok%20Nagar,%20Mandya,%20Karnataka%20571401&t=&z=15&ie=UTF8&iwloc=&output=embed"
             width="100%"
             height="100%"
             style={{ border: 0, filter: 'invert(90%) hue-rotate(180deg) contrast(120%)' }}

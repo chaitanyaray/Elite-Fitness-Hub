@@ -21,7 +21,7 @@ const testimonialsData: Testimonial[] = [
     rating: 5,
     result: 'Lost 14 kg & Built Muscle',
     duration: '4 Months',
-    quote: 'V555 Fitness Zone transformed my life! The dark luxury atmosphere and dedicated coaching kept me consistent. The steam bath post workout is pure gold.',
+    quote: 'Crystal Gym transformed my life! The dark luxury atmosphere and dedicated coaching kept me consistent. The steam bath post workout is pure gold.',
     image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80',
   },
   {
@@ -31,7 +31,7 @@ const testimonialsData: Testimonial[] = [
     rating: 5,
     result: 'Dropped 8% Body Fat',
     duration: '3 Months',
-    quote: 'As a woman, finding a high-end gym in Moti Nagar, Borabanda with knowledgeable trainers and safe hygienic facilities was crucial. V555 Fitness Zone exceeded all my expectations!',
+    quote: 'As a woman, finding a high-end gym in Ashok Nagar, Mandya with knowledgeable trainers and safe hygienic facilities was crucial. Crystal Gym exceeded all my expectations!',
     image: 'https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&w=800&q=80',
   },
   {
@@ -73,14 +73,14 @@ export const TestimonialsPage: React.FC = () => {
       
       {/* Header */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-        <span className="inline-block px-4 py-1 rounded-full bg-[#FF4D4D]/10 border border-[#FF4D4D]/30 text-xs font-bold uppercase tracking-widest text-[#FF4D4D]">
+        <span className="inline-block px-4 py-1 rounded-full bg-[#A855F7]/10 border border-[#A855F7]/30 text-xs font-bold uppercase tracking-widest text-[#A855F7]">
           PROVEN RESULTS
         </span>
         <h1 className="text-4xl sm:text-6xl md:text-7xl font-black font-heading uppercase text-white tracking-tight">
-          MEMBER <span className="text-[#FF4D4D]">SUCCESS STORIES</span>
+          MEMBER <span className="text-[#A855F7]">SUCCESS STORIES</span>
         </h1>
         <p className="text-zinc-400 text-base max-w-2xl mx-auto">
-          Real stories, real body transformations, and real feedback from our community members at V555 Fitness Zone, Moti Nagar, Borabanda, Hyderabad.
+          Real stories, real body transformations, and real feedback from our community members at Crystal Gym, Ashok Nagar, Mandya, Karnataka.
         </p>
       </section>
 
@@ -100,21 +100,21 @@ export const TestimonialsPage: React.FC = () => {
             >
               {/* Member Image */}
               <div className="md:col-span-5 relative">
-                <div className="w-48 h-48 sm:w-64 sm:h-64 mx-auto rounded-3xl overflow-hidden border-2 border-[#FF4D4D] shadow-[0_0_25px_rgba(255,77,77,0.3)]">
+                <div className="w-48 h-48 sm:w-64 sm:h-64 mx-auto rounded-3xl overflow-hidden border-2 border-[#A855F7] shadow-[0_0_25px_rgba(168, 85, 247,0.3)]">
                   <img
                     src={current.image}
                     alt={current.name}
                     className="w-full h-full object-cover"
                   />
                 </div>
-                <span className="absolute -bottom-3 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-black border border-[#FF4D4D] text-[#FF4D4D] text-xs font-black uppercase tracking-wider whitespace-nowrap shadow-lg">
+                <span className="absolute -bottom-3 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-black border border-[#A855F7] text-[#A855F7] text-xs font-black uppercase tracking-wider whitespace-nowrap shadow-lg">
                   {current.result}
                 </span>
               </div>
 
               {/* Member Content */}
               <div className="md:col-span-7 space-y-4 text-center md:text-left">
-                <div className="flex items-center justify-center md:justify-start gap-1 text-[#FF4D4D]">
+                <div className="flex items-center justify-center md:justify-start gap-1 text-[#A855F7]">
                   {[...Array(current.rating)].map((_, i) => (
                     <Star key={i} className="w-5 h-5 fill-current" />
                   ))}
@@ -142,7 +142,7 @@ export const TestimonialsPage: React.FC = () => {
                   key={i}
                   onClick={() => setActiveIndex(i)}
                   className={`w-3 h-3 rounded-full transition-all ${
-                    activeIndex === i ? 'bg-[#FF4D4D] w-8' : 'bg-zinc-800 hover:bg-zinc-700'
+                    activeIndex === i ? 'bg-[#A855F7] w-8' : 'bg-zinc-800 hover:bg-zinc-700'
                   }`}
                   aria-label={`Slide ${i + 1}`}
                 />
@@ -176,19 +176,19 @@ export const TestimonialsPage: React.FC = () => {
           {testimonialsData.map((t) => (
             <div key={t.id} className="glass-card p-6 rounded-2xl border border-white/10 space-y-4">
               <div className="flex items-center gap-4">
-                <img src={t.image} alt={t.name} className="w-12 h-12 rounded-full object-cover border border-[#FF4D4D]" />
+                <img src={t.image} alt={t.name} className="w-12 h-12 rounded-full object-cover border border-[#A855F7]" />
                 <div>
                   <h4 className="text-white font-bold font-heading text-sm">{t.name}</h4>
                   <p className="text-xs text-zinc-400">{t.role}</p>
                 </div>
-                <div className="ml-auto flex text-[#FF4D4D]">
+                <div className="ml-auto flex text-[#A855F7]">
                   {[...Array(t.rating)].map((_, i) => (
                     <Star key={i} className="w-3.5 h-3.5 fill-current" />
                   ))}
                 </div>
               </div>
               <p className="text-xs text-zinc-300 italic">"{t.quote}"</p>
-              <div className="inline-block px-3 py-1 rounded-full bg-zinc-900 text-[#FF4D4D] text-[10px] font-bold uppercase">
+              <div className="inline-block px-3 py-1 rounded-full bg-zinc-900 text-[#A855F7] text-[10px] font-bold uppercase">
                 Result: {t.result}
               </div>
             </div>
