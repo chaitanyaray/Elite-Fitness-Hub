@@ -89,14 +89,14 @@ export const MembershipPage: React.FC<MembershipPageProps> = ({ onOpenJoinModal 
       
       {/* Header */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-        <span className="inline-block px-4 py-1 rounded-full bg-[#A855F7]/10 border border-[#A855F7]/30 text-xs font-bold uppercase tracking-widest text-[#A855F7]">
+        <span className="inline-block px-4 py-1 rounded-full bg-[#0EA5E9]/10 border border-[#0EA5E9]/30 text-xs font-bold uppercase tracking-widest text-[#0EA5E9]">
           TRANSPARENT PRICING
         </span>
         <h1 className="text-4xl sm:text-6xl md:text-7xl font-black font-heading uppercase text-white tracking-tight">
-          MEMBERSHIP <span className="text-[#A855F7]">PLANS</span>
+          MEMBERSHIP <span className="text-[#0EA5E9]">PLANS</span>
         </h1>
         <p className="text-zinc-400 text-base max-w-2xl mx-auto">
-          Choose the membership tier that aligns with your fitness goals. Flexible plans with zero hidden fees in Karnataka.
+          Choose the membership tier that aligns with your fitness goals. Flexible plans with zero hidden fees in Telangana.
         </p>
 
         {/* Billing Cycle Toggle */}
@@ -105,7 +105,7 @@ export const MembershipPage: React.FC<MembershipPageProps> = ({ onOpenJoinModal 
             onClick={() => setBillingCycle('monthly')}
             className={`px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all ${
               billingCycle === 'monthly'
-                ? 'bg-[#A855F7] text-black shadow-lg shadow-[#A855F7]/20'
+                ? 'bg-[#0EA5E9] text-black shadow-lg shadow-[#0EA5E9]/20'
                 : 'text-zinc-400 hover:text-white'
             }`}
           >
@@ -115,12 +115,12 @@ export const MembershipPage: React.FC<MembershipPageProps> = ({ onOpenJoinModal 
             onClick={() => setBillingCycle('annual')}
             className={`px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all flex items-center gap-2 ${
               billingCycle === 'annual'
-                ? 'bg-[#A855F7] text-black shadow-lg shadow-[#A855F7]/20'
+                ? 'bg-[#0EA5E9] text-black shadow-lg shadow-[#0EA5E9]/20'
                 : 'text-zinc-400 hover:text-white'
             }`}
           >
             <span>Annual Plan</span>
-            <span className="px-2 py-0.5 rounded-full bg-black text-[#A855F7] text-[10px] font-black">
+            <span className="px-2 py-0.5 rounded-full bg-black text-[#0EA5E9] text-[10px] font-black">
               SAVE 25%
             </span>
           </button>
@@ -139,7 +139,7 @@ export const MembershipPage: React.FC<MembershipPageProps> = ({ onOpenJoinModal 
                 whileHover={{ y: -6 }}
                 className={`glass-card rounded-3xl p-8 border relative flex flex-col justify-between transition-all duration-300 ${
                   plan.isPopular
-                    ? 'border-[#A855F7] shadow-[0_0_35px_rgba(168, 85, 247,0.2)] bg-gradient-to-b from-zinc-900/90 to-zinc-950/90'
+                    ? 'border-[#0EA5E9] shadow-[0_0_35px_rgba(14, 165, 233,0.2)] bg-gradient-to-b from-zinc-900/90 to-zinc-950/90'
                     : 'border-white/10 hover:border-white/30'
                 }`}
               >
@@ -148,7 +148,7 @@ export const MembershipPage: React.FC<MembershipPageProps> = ({ onOpenJoinModal 
                   <span
                     className={`absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full font-black text-[10px] uppercase tracking-widest ${
                       plan.isPopular
-                        ? 'bg-[#A855F7] text-black shadow-[0_0_15px_rgba(168, 85, 247,0.5)]'
+                        ? 'bg-[#0EA5E9] text-black shadow-[0_0_15px_rgba(14, 165, 233,0.5)]'
                         : 'bg-zinc-800 text-white border border-zinc-700'
                     }`}
                   >
@@ -169,7 +169,7 @@ export const MembershipPage: React.FC<MembershipPageProps> = ({ onOpenJoinModal 
                   {/* Price */}
                   <div className="py-4 border-y border-zinc-800/80">
                     <div className="flex items-baseline gap-1">
-                      <span className="text-xl font-bold text-[#A855F7]">₹</span>
+                      <span className="text-xl font-bold text-[#0EA5E9]">₹</span>
                       <span className="text-5xl font-black font-heading text-white tracking-tight">
                         {price.toLocaleString()}
                       </span>
@@ -193,7 +193,7 @@ export const MembershipPage: React.FC<MembershipPageProps> = ({ onOpenJoinModal 
                       {plan.features.map((feat, i) => (
                         <li key={i} className="flex items-center gap-3 text-xs">
                           {feat.included ? (
-                            <div className="w-5 h-5 rounded-full bg-[#A855F7]/20 border border-[#A855F7]/40 flex items-center justify-center text-[#A855F7] shrink-0">
+                            <div className="w-5 h-5 rounded-full bg-[#0EA5E9]/20 border border-[#0EA5E9]/40 flex items-center justify-center text-[#0EA5E9] shrink-0">
                               <Check className="w-3.5 h-3.5 stroke-[3]" />
                             </div>
                           ) : (
@@ -216,7 +216,7 @@ export const MembershipPage: React.FC<MembershipPageProps> = ({ onOpenJoinModal 
                     onClick={onOpenJoinModal}
                     className={`w-full py-4 rounded-xl font-black text-xs uppercase tracking-wider transition-all ${
                       plan.isPopular
-                        ? 'bg-[#A855F7] hover:bg-[#C084FC] text-black shadow-[0_0_20px_rgba(168, 85, 247,0.3)]'
+                        ? 'bg-[#0EA5E9] hover:bg-[#38BDF8] text-black shadow-[0_0_20px_rgba(14, 165, 233,0.3)]'
                         : 'bg-white hover:bg-zinc-200 text-black'
                     }`}
                   >
@@ -225,15 +225,15 @@ export const MembershipPage: React.FC<MembershipPageProps> = ({ onOpenJoinModal 
 
                   <div className="flex gap-2">
                     <a
-                      href="tel:09019926939"
+                      href="tel:7095203093"
                       className="flex-1 py-2.5 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-zinc-300 font-bold text-[10px] uppercase tracking-wider border border-zinc-800 flex items-center justify-center gap-1.5"
                     >
-                      <Phone className="w-3.5 h-3.5 text-[#A855F7]" />
+                      <Phone className="w-3.5 h-3.5 text-[#0EA5E9]" />
                       <span>Call Us</span>
                     </a>
 
                     <a
-                      href={`https://wa.me/919019926939?text=Hi%20Crystal%20Gym,%20I%20am%20interested%20in%20the%20${encodeURIComponent(plan.name)}.`}
+                      href={`https://wa.me/917095203093?text=Hi%20The Sky Fitness%20Gym,%20I%20am%20interested%20in%20the%20${encodeURIComponent(plan.name)}.`}
                       target="_blank"
                       rel="noreferrer"
                       className="flex-1 py-2.5 rounded-lg bg-emerald-950/80 hover:bg-emerald-900/80 text-emerald-400 font-bold text-[10px] uppercase tracking-wider border border-emerald-800/60 flex items-center justify-center gap-1.5"
@@ -254,7 +254,7 @@ export const MembershipPage: React.FC<MembershipPageProps> = ({ onOpenJoinModal 
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="glass-card p-6 rounded-2xl border border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-[#A855F7]/10 border border-[#A855F7]/30 text-[#A855F7] flex items-center justify-center shrink-0">
+            <div className="w-10 h-10 rounded-xl bg-[#0EA5E9]/10 border border-[#0EA5E9]/30 text-[#0EA5E9] flex items-center justify-center shrink-0">
               <Shield className="w-5 h-5" />
             </div>
             <div>
@@ -263,8 +263,8 @@ export const MembershipPage: React.FC<MembershipPageProps> = ({ onOpenJoinModal 
             </div>
           </div>
           <a
-            href="tel:09019926939"
-            className="px-6 py-2.5 rounded-full bg-zinc-900 border border-zinc-700 text-white font-bold text-xs uppercase tracking-wider hover:border-[#A855F7] hover:text-[#A855F7]"
+            href="tel:7095203093"
+            className="px-6 py-2.5 rounded-full bg-zinc-900 border border-zinc-700 text-white font-bold text-xs uppercase tracking-wider hover:border-[#0EA5E9] hover:text-[#0EA5E9]"
           >
             Contact Desk
           </a>

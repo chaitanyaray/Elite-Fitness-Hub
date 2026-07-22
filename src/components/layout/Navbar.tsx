@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { NavLink, Link, useLocation } from 'react-router-dom';
 import { Menu, X, Phone, ArrowUpRight } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
-import logo from '../../assets/logo.svg';
 
 interface NavbarProps {
   onOpenJoinModal: () => void;
@@ -53,12 +52,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenJoinModal }) => {
         <div className="flex items-center justify-between">
           
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-3 group">
-            <img 
-              src={logo} 
-              alt="Crystal Gym Logo" 
-              className="h-10 w-auto object-contain group-hover:scale-105 transition-transform duration-300"
-            />
+          <Link to="/" className="flex items-center group">
+            <span className="text-xl font-black tracking-wider text-white font-heading uppercase leading-none hover:scale-105 transition-transform duration-300">
+              SKY <span className="text-[#0EA5E9]">FITNESS</span>
+            </span>
           </Link>
 
           {/* Desktop Nav Links */}
@@ -78,7 +75,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenJoinModal }) => {
                   {isActive && (
                     <motion.div
                       layoutId="activeNavTab"
-                      className="absolute inset-0 bg-[#A855F7] rounded-full z-0"
+                      className="absolute inset-0 bg-[#0EA5E9] rounded-full z-0"
                       transition={{ type: 'spring', stiffness: 400, damping: 30 }}
                     />
                   )}
@@ -91,16 +88,16 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenJoinModal }) => {
           {/* Action Call / Join Buttons */}
           <div className="hidden md:flex items-center gap-3">
             <a
-              href="tel:09019926939"
+              href="tel:7095203093"
               className="hidden xl:flex items-center gap-2 px-4 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider text-zinc-300 hover:text-white bg-zinc-900/80 hover:bg-zinc-800 border border-zinc-700/60 transition-all duration-300"
             >
-              <Phone className="w-3.5 h-3.5 text-[#A855F7]" />
-              <span>09019926939</span>
+              <Phone className="w-3.5 h-3.5 text-[#0EA5E9]" />
+              <span>7095203093</span>
             </a>
 
             <button
               onClick={onOpenJoinModal}
-              className="flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#A855F7] text-black font-extrabold text-xs uppercase tracking-wider hover:bg-[#C084FC] shadow-[0_0_20px_rgba(168, 85, 247,0.3)] hover:shadow-[0_0_30px_rgba(168, 85, 247,0.5)] transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0"
+              className="flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#0EA5E9] text-black font-extrabold text-xs uppercase tracking-wider hover:bg-[#38BDF8] shadow-[0_0_20px_rgba(14, 165, 233,0.3)] hover:shadow-[0_0_30px_rgba(14, 165, 233,0.5)] transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0"
             >
               <span>JOIN NOW</span>
               <ArrowUpRight className="w-4 h-4 stroke-[3]" />
@@ -111,14 +108,14 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenJoinModal }) => {
           <div className="flex lg:hidden items-center gap-2">
             <button
               onClick={onOpenJoinModal}
-              className="md:hidden px-3.5 py-1.5 rounded-full bg-[#A855F7] text-black font-extrabold text-xs uppercase tracking-wider"
+              className="md:hidden px-3.5 py-1.5 rounded-full bg-[#0EA5E9] text-black font-extrabold text-xs uppercase tracking-wider"
             >
               JOIN
             </button>
 
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2.5 rounded-xl bg-zinc-900/90 text-white border border-zinc-800 hover:text-[#A855F7] transition-colors"
+              className="p-2.5 rounded-xl bg-zinc-900/90 text-white border border-zinc-800 hover:text-[#0EA5E9] transition-colors"
               aria-label="Toggle Navigation Menu"
             >
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -147,7 +144,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenJoinModal }) => {
                     to={link.path}
                     className={`px-4 py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-all flex items-center justify-between ${
                       isActive
-                        ? 'bg-[#A855F7] text-black shadow-lg shadow-[#A855F7]/20'
+                        ? 'bg-[#0EA5E9] text-black shadow-lg shadow-[#0EA5E9]/20'
                         : 'text-zinc-300 hover:bg-zinc-900 hover:text-white'
                     }`}
                   >
@@ -159,11 +156,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenJoinModal }) => {
 
               <div className="pt-4 border-t border-zinc-800/80 flex flex-col gap-3 mt-2">
                 <a
-                  href="tel:09019926939"
+                  href="tel:7095203093"
                   className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-zinc-900 text-white font-bold text-xs uppercase tracking-wider border border-zinc-800"
                 >
-                  <Phone className="w-4 h-4 text-[#A855F7]" />
-                  <span>Call Us: 09019926939</span>
+                  <Phone className="w-4 h-4 text-[#0EA5E9]" />
+                  <span>Call Us: 7095203093</span>
                 </a>
 
                 <button
@@ -171,7 +168,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenJoinModal }) => {
                     setMobileMenuOpen(false);
                     onOpenJoinModal();
                   }}
-                  className="w-full py-3.5 rounded-xl bg-[#A855F7] text-black font-black text-sm uppercase tracking-wider shadow-[0_0_20px_rgba(168, 85, 247,0.3)]"
+                  className="w-full py-3.5 rounded-xl bg-[#0EA5E9] text-black font-black text-sm uppercase tracking-wider shadow-[0_0_20px_rgba(14, 165, 233,0.3)]"
                 >
                   Claim Free Trial & Join
                 </button>
